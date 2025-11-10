@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>oppositecode 的个人页面</title>
+  <!-- 引入外部样式（可选，用Tailwind简化CSS） -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 引入图标库（Font Awesome） -->
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <style>
+    /* 基础样式 */
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      scroll-behavior: smooth; /* 平滑滚动 */
+    }
+    .section {
+      padding: 60px 20px;
+    }
+    .card {
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px); /* 悬停上浮效果 */
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- 1. 导航栏 -->
+  <nav class="fixed top-0 w-full bg-white shadow-md z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <a href="#" class="text-xl font-bold text-blue-600">oppositecode</a>
+      <div>
+        <a href="#about" class="px-3 py-2 hover:text-blue-600">关于我</a>
+        <a href="#projects" class="px-3 py-2 hover:text-blue-600">项目</a>
+        <a href="#skills" class="px-3 py-2 hover:text-blue-600">技能</a>
+        <a href="#contact" class="px-3 py-2 hover:text-blue-600">联系</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. 个人介绍（Hero区域） -->
+  <section class="section pt-24 bg-gradient-to-br from-blue-50 to-indigo-100">
+    <div class="container mx-auto text-center">
+      <img src="https://github.com/oppositecode.png" alt="头像" class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-lg">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">你好，我是 oppositecode</h1>
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+        一名热爱技术的开发者，专注于[Web安全/前端开发/后端架构]，喜欢折腾开源项目和分享技术心得。
+      </p>
+      <div class="mt-8">
+        <a href="#projects" class="bg-blue-600 text-white px-6 py-3 rounded-lg inline-block hover:bg-blue-700">查看我的项目</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 关于我 -->
+  <section id="about" class="section bg-white">
+    <div class="container mx-auto max-w-4xl">
+      <h2 class="text-3xl font-bold mb-8 text-center">关于我</h2>
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <p class="mb-4">
+            我目前在[HNU]学习[计算机]，主要技术栈包括[Python、Web渗透、Vue]。
+          </p>
+          <p>
+            平时喜欢在GitHub上开源项目，研究[网络安全工具/前后端开发]，欢迎关注我的仓库一起交流～
+          </p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-lg">
+          <h3 class="font-bold mb-2">近期目标</h3>
+          <ul class="list-disc pl-5 space-y-2">
+            <li>完成[一个SQL注入检测工具]</li>
+            <li>学习[新技术，如：Docker容器化]</li>
+            <li>分享技术博客</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 项目展示 -->
+  <section id="projects" class="section bg-gray-50">
+    <div class="container mx-auto max-w-5xl">
+      <h2 class="text-3xl font-bold mb-8 text-center">我的项目</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 项目1 -->
+        <div class="card bg-white rounded-lg shadow p-5">
+          <h3 class="font-bold text-xl mb-2">blind_watermark_gui</h3>
+          <p class="text-gray-600 mb-3">这是一个基于频域变换的图像盲水印工具，具有强大的抗攻击能力，支持文本、图片和二进制三种水印类型。</p>
+          <a href="https://github.com/oppositecode/blind_watermark_GUI" target="_blank" class="text-blue-600 hover:underline flex items-center">
+            <i class="fa fa-github mr-2"></i> 查看源码
+          </a>
+        </div>
+        <!-- 项目2 -->
+        <div class="card bg-white rounded-lg shadow p-5">
+          <h3 class="font-bold text-xl mb-2">python的学习日常(暂时未更新)</h3>
+          <p class="text-gray-600 mb-3">无</p>
+          <a href="https://github.com/oppositecode/-" target="_blank" class="text-blue-600 hover:underline flex items-center">
+            <i class="fa fa-github mr-2"></i> 查看源码
+          </a>
+        </div>
+        <!-- 可添加更多项目 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 技能标签 -->
+  <section id="skills" class="section bg-white">
+    <div class="container mx-auto max-w-4xl">
+      <h2 class="text-3xl font-bold mb-8 text-center">技能栈</h2>
+      <div class="flex flex-wrap justify-center gap-3">
+        <!-- 技术标签（根据你的技能替换） -->
+        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full">Python</span>
+        <span class="bg-green-100 text-green-800 px-4 py-2 rounded-full">SQL注入测试</span>
+        <span class="bg-purple-100 text-purple-800 px-4 py-2 rounded-full">Burp Suite</span>
+        <span class="bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full">Git</span>
+        <span class="bg-red-100 text-red-800 px-4 py-2 rounded-full">Web安全</span>
+        <!-- 可添加更多技能 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 联系方式 -->
+  <section id="contact" class="section bg-gray-50">
+    <div class="container mx-auto max-w-4xl text-center">
+      <h2 class="text-3xl font-bold mb-8">联系我</h2>
+      <div class="flex justify-center gap-6 text-2xl">
+        <a href="https://github.com/oppositecode" target="_blank" class="text-gray-700 hover:text-blue-600">
+          <i class="fa fa-github"></i> GitHub
+        </a>
+        <a href="mailto:hjh050429@outlook.com" class="text-gray-700 hover:text-blue-600">
+          <i class="fa fa-envelope"></i> 邮箱
+        </a>
+        <a href="https://blog.csdn.net/2301_80121968?spm=1000.2115.3001.5343" target="_blank" class="text-gray-700 hover:text-blue-600">
+          <i class="fa fa-CSDN"></i> CSDN
+        </a>
+        <!-- 可添加其他平台：知乎、博客等 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-gray-800 text-white py-6">
+    <div class="container mx-auto text-center">
+      <p>© 2025 oppositecode. 用 GitHub Pages 搭建</p>
+    </div>
+  </footer>
+
+</body>
+</html>
